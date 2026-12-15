@@ -44,6 +44,7 @@ def test_cos_agent_provider_unit_data_dashboard_serialization():
         "dashboards": [encoded_dashboard],
         "metrics_scrape_jobs": [],
         "log_slots": [],
+        "include_log_files": None,
         "subordinate": True,
         "tracing_protocols": None,
     }
@@ -79,6 +80,7 @@ def test_cos_agent_provider_tracing_protocols_are_passed():
         "dashboards": [],
         "metrics_scrape_jobs": [],
         "log_slots": [],
+        "include_log_files": None,
         "subordinate": True,
         "tracing_protocols": ["otlp_grpc", "otlp_http"],
     }
